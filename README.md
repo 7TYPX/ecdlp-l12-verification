@@ -73,13 +73,14 @@ Any Python 3.9 or later. No packages are required. `search_check.py` and `search
 
 ## Checksums
 
-The preprint and its archives are published by the author with a `SHA256SUMS.txt`. Three of the four listed files were downloaded and verified against it:
+The preprint and its archives are published by the author with a `SHA256SUMS.txt`. All four listed files were downloaded and verified against it:
 
     fc682a2fe65856ab5a1b4a9f66a64c9dc8ff0909346977a341f211a921a86b80  ec-dlog-sqrt12.pdf
     b9769c5d6dc6e097dda6e47d97e60aa7d3fdab075c5247f6ae8d2e86ea802f3b  hexagon-source.zip
     fe08f7e26b823fdc1c7eb9612beceb4d8e34a65f23625358e178730dadc9f24d  proof-checks.zip
+    b11b68d76589580d8ae54aa84793b861156320e7371e01e787127355f225718e  cost-guide.html
 
-The fourth, `cost-guide.html`, was not fetched. The files themselves are not redistributed here; they are available from the author's release.
+The files themselves are not redistributed here; they are available from the author's release.
 
 ## Scope and limits
 
