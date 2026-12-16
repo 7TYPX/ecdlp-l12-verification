@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Independent checks of an L[1/2] elliptic curve discrete logarithm preprint"
+abstract: >-
+  Eighteen standalone Python scripts that reproduce the identities, the worked
+  example, the search step and the cost arithmetic of the preprint
+  hexagon:2612.02490v1, and evaluate its cost model at real curve sizes. The
+  README states what was checked, what was not, and what no finite computation
+  can settle.
+type: software
+authors:
+  - name: "7TYPX Research"
+    website: "https://7typx.com"
+    email: hello@7typx.com
+repository-code: "https://github.com/7TYPX/ecdlp-l12-verification"
+url: "https://7typx.com"
+license: MIT
+date-released: 2026-12-16
+keywords:
+  - elliptic curve discrete logarithm
+  - secp256k1
+  - reproducible verification
+  - post-quantum
+message: >-
+  If you use these scripts or quote the numbers in the README, please cite this
+  repository. The scripts are MIT; the README text is CC BY 4.0.

@@ -100,4 +100,9 @@ Corrections are welcome. If a script is wrong, say which line and what it should
 
 ## Licence
 
-The scripts are released under the MIT licence. See `LICENSE`.
+The scripts are released under the MIT licence (`LICENSE`); this README is CC BY 4.0. Both are free
+licences: use the material, including commercially, without asking us and without paying us, and credit
+7TYPX Research when you do. `NOTICE` has the details and `CITATION.cff` a citable form. The 7TYPX name
+and wordmark are not licensed with the material: cite us by name, but do not label a fork 7TYPX.
+
+The preprint itself belongs to its author and is not covered by any of this.
